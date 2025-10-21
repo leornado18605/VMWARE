@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="nhanvien.xsl"?>
+
+<congty>
+	<donvi madv="a01">
+		<tendv>Phòng tổ chức</tendv>
+		<dienthoai>0437856864</dienthoai>
+
+		<nhanvien>
+			<manv>tc01</manv>
+			<hoten>Lê Thu Hà</hoten>
+			<ngaysinh>1988-12-23</ngaysinh>
+			<gioitinh>Nữ</gioitinh>
+			<hsLuong>3.2</hsLuong>
+		</nhanvien>
+
+		<nhanvien>
+			<manv>tc02</manv>
+			<hoten>Nguyễn Minh Anh</hoten>
+			<ngaysinh>1991-05-10</ngaysinh>
+			<gioitinh>Nam</gioitinh>
+			<hsLuong>2.8</hsLuong>
+		</nhanvien>
+
+		<nhanvien>
+			<manv>tc03</manv>
+			<hoten>Trần Quốc Bảo</hoten>
+			<ngaysinh>1990-02-12</ngaysinh>
+			<gioitinh>Nam</gioitinh>
+			<hsLuong>3.6</hsLuong>
+		</nhanvien>
+	</donvi>
+</congty>

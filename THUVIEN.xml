@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="THUVIEN.xslt"?>
+
+<TV TenTV="Thư viện Đại học Công nghiệp TP.HCM">
+	<!-- ================= NXB 1 ================= -->
+	<NhaXB TenNXB="Giáo dục">
+		<Sach MaSach="S001">
+			<TenSach>Tin học văn phòng</TenSach>
+			<TheLoai>Tin học</TheLoai>
+			<SoTrang>120</SoTrang>
+		</Sach>
+		<Sach MaSach="S002">
+			<TenSach>Toán cao cấp</TenSach>
+			<TheLoai>Toán học</TheLoai>
+			<SoTrang>250</SoTrang>
+		</Sach>
+		<Sach MaSach="S003">
+			<TenSach>Giải tích 1</TenSach>
+			<TheLoai>Toán học</TheLoai>
+			<SoTrang>180</SoTrang>
+		</Sach>
+		<Sach MaSach="S004">
+			<TenSach>Kinh tế vi mô</TenSach>
+			<TheLoai>Kinh tế</TheLoai>
+			<SoTrang>300</SoTrang>
+		</Sach>
+	</NhaXB>
+
+	<!-- ================= NXB 2 ================= -->
+	<NhaXB TenNXB="Tuổi trẻ">
+		<Sach MaSach="S005">
+			<TenSach>Lập trình Python</TenSach>
+			<TheLoai>Tin học</TheLoai>
+			<SoTrang>350</SoTrang>
+		</Sach>
+		<Sach MaSach="S006">
+			<TenSach>Thiết kế Web cơ bản</TenSach>
+			<TheLoai>Công nghệ thông tin</TheLoai>
+			<SoTrang>220</SoTrang>
+		</Sach>
+		<Sach MaSach="S007">
+			<TenSach>Khởi nghiệp 101</TenSach>
+			<TheLoai>Kinh tế</TheLoai>
+			<SoTrang>150</SoTrang>
+		</Sach>
+	</NhaXB>
+
+	<!-- ================= NXB 3 ================= -->
+	<NhaXB TenNXB="Khoa học kỹ thuật">
+		<Sach MaSach="S008">
+			<TenSach>Điện tử cơ bản</TenSach>
+			<TheLoai>Kỹ thuật</TheLoai>
+			<SoTrang>400</SoTrang>
+		</Sach>
+		<Sach MaSach="S009">   
+			<TenSach>Lý thuyết mạch</TenSach>
+			<TheLoai>Kỹ thuật điện</TheLoai>
+			<SoTrang>320</SoTrang>
+		</Sach>
+		<Sach MaSach="S010">
+			<TenSach>Cơ học ứng dụng</TenSach>
+			<TheLoai>Cơ khí</TheLoai>
+			<SoTrang>280</SoTrang>
+		</Sach>
+	</NhaXB>
+</TV>

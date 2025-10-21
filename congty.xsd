@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="congty"
+    targetNamespace="http://tempuri.org/congty.xsd"
+    elementFormDefault="qualified"
+    xmlns="http://tempuri.org/congty.xsd"
+    xmlns:mstns="http://tempuri.org/congty.xsd"
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+>
+
+	<xs:element name ="congty">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name ="donvi" maxOccurs="10" >
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="tendv" type="xs:string"/>
+							<xs:element name="dienthoai">
+								<!--tu dinh nghia-->
+								<xs:simpleType>
+
+									<xs:restriction base="xs:integer">
+										<xs:pattern value ="\d{10}"/>
+									</xs:restriction>
+								</xs:simpleType>
+							</xs:element>
+
+							<xs:element name="nhanvien" maxOccurs="unbounded">
+								<xs:complexType>
+									<xs:sequence>
+										<xs:element name="manv">
+											<!--duy nhat -->
+											<xs:simpleType>
+												<xs:restriction base ="xs:ID">
+													<xs:maxLength value="4"/>
+												</xs:restriction>
+											</xs:simpleType>
+										</xs:element>
+
+										<xs:element name="hoten" type="xs:string"/>
+										<xs:element name="ngaysinh" type="xs:date"/>
+
+										<!--gioi tinh chi chon nam hoac nu-->
+										<xs:element name="gioitinh">
+											<xs:simpleType>
+												<xs:restriction base="xs:string">
+													<xs:enumeration value="nam"/>
+													<xs:enumeration value="nu"/>
+												</xs:restriction>
+											</xs:simpleType>
+										</xs:element>
+										<xs:element name="hsluong">
+											<xs:simpleType>
+												<xs:restriction base="xs:ouble">
+													<xs:minInclusive value ="2.34"/>
+													<xs:maxInclusive value ="8.8"/>
+												</xs:restriction>
+											</xs:simpleType>
+										</xs:element>
+									</xs:sequence>
+								</xs:complexType>
+
+							</xs:element>
+						</xs:sequence>
+
+
+						<xs:attribute name ="madv">
+
+							<!--madv la duy nhat-->
+							<xs:simpleType>
+								<xs:restriction base="xs:ID">
+
+									<!--do dai toi da la 4-->
+									<xs:maxLength value="4"/>
+
+								</xs:restriction>
+							</xs:simpleType>
+						</xs:attribute>
+					</xs:complexType>
+				</xs:element>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>

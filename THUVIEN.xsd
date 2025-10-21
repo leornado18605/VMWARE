@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="THUVIEN"
+	xmlns:xs="http://www.w3.org/2001/XMLSchema"
+	elementFormDefault="qualified">
+
+	<!-- 🔹 PHẦN TỬ GỐC: THƯ VIỆN -->
+	<xs:element name="TV">
+		<xs:complexType>
+			<xs:sequence>
+
+				<!-- 🔹 NHÀ XUẤT BẢN (tối đa 10) -->
+				<xs:element name="NhaXB" maxOccurs="10">
+					<xs:complexType>
+						<xs:sequence>
+
+							<!-- 🔹 DANH SÁCH SÁCH (không giới hạn) -->
+							<xs:element name="Sach" maxOccurs="unbounded">
+								<xs:complexType>
+									<xs:sequence>
+
+										<!-- Tên sách -->
+										<xs:element name="TenSach" type="xs:string"/>
+
+										<!-- Thể loại -->
+										<xs:element name="TheLoai" type="xs:string"/>
+
+										<!-- Giới hạn số trang từ 50–400 -->
+										<xs:element name="SoTrang">
+											<xs:simpleType>
+												<xs:restriction base="xs:integer">
+													<xs:minInclusive value="50"/>
+													<xs:maxInclusive value="400"/>
+												</xs:restriction>
+											</xs:simpleType>
+										</xs:element>
+
+									</xs:sequence>
+
+									<!-- 🔸 Mã sách: duy nhất toàn file -->
+									<xs:attribute name="MaSach" type="xs:ID" use="required"/>
+								</xs:complexType>
+							</xs:element>
+
+						</xs:sequence>
+
+						<!-- 🔸 Ràng buộc tên nhà xuất bản -->
+						<xs:attribute name="TenNXB" use="required">
+							<xs:simpleType>
+								<xs:restriction base="xs:string">
+									<xs:enumeration value="Giáo dục"/>
+									<xs:enumeration value="Tuổi trẻ"/>
+									<xs:enumeration value="Khoa học kỹ thuật"/>
+								</xs:restriction>
+							</xs:simpleType>
+						</xs:attribute>
+
+					</xs:complexType>
+				</xs:element>
+
+			</xs:sequence>
+
+			<!-- 🔸 Thuộc tính tên thư viện -->
+			<xs:attribute name="TenTV" type="xs:string" use="required"/>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>

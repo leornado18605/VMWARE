@@ -1,0 +1,178 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#_Tx1\\bai1_tichHop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{81914A0B-C817-4D1D-9510-43C977899F50}|bai1_tichHop.csproj|d:\\c#_tx1\\bai1_tichhop\\thuvien.xsd||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{81914A0B-C817-4D1D-9510-43C977899F50}|bai1_tichHop.csproj|solutionrelative:thuvien.xsd||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81914A0B-C817-4D1D-9510-43C977899F50}|bai1_tichHop.csproj|d:\\c#_tx1\\bai1_tichhop\\thuvien.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{81914A0B-C817-4D1D-9510-43C977899F50}|bai1_tichHop.csproj|solutionrelative:thuvien.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81914A0B-C817-4D1D-9510-43C977899F50}|bai1_tichHop.csproj|d:\\c#_tx1\\bai1_tichhop\\thuvien.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{81914A0B-C817-4D1D-9510-43C977899F50}|bai1_tichHop.csproj|solutionrelative:thuvien.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81914A0B-C817-4D1D-9510-43C977899F50}|bai1_tichHop.csproj|d:\\c#_tx1\\bai1_tichhop\\thuvien.xsd||{DEE6CEF9-3BCA-449A-82A6-FC757D6956FB}|",
+      "RelativeMoniker": "D:0:0:{81914A0B-C817-4D1D-9510-43C977899F50}|bai1_tichHop.csproj|solutionrelative:thuvien.xsd||{DEE6CEF9-3BCA-449A-82A6-FC757D6956FB}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81914A0B-C817-4D1D-9510-43C977899F50}|bai1_tichHop.csproj|d:\\c#_tx1\\bai1_tichhop\\congty.xsd||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{81914A0B-C817-4D1D-9510-43C977899F50}|bai1_tichHop.csproj|solutionrelative:congty.xsd||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81914A0B-C817-4D1D-9510-43C977899F50}|bai1_tichHop.csproj|D:\\C#_Tx1\\bai1_tichHop\\congty.xsd||{DEE6CEF9-3BCA-449A-82A6-FC757D6956FB}|",
+      "RelativeMoniker": "D:0:0:{81914A0B-C817-4D1D-9510-43C977899F50}|bai1_tichHop.csproj|solutionrelative:congty.xsd||{DEE6CEF9-3BCA-449A-82A6-FC757D6956FB}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81914A0B-C817-4D1D-9510-43C977899F50}|bai1_tichHop.csproj|D:\\C#_Tx1\\bai1_tichHop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{81914A0B-C817-4D1D-9510-43C977899F50}|bai1_tichHop.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81914A0B-C817-4D1D-9510-43C977899F50}|bai1_tichHop.csproj|d:\\c#_tx1\\bai1_tichhop\\congty.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{81914A0B-C817-4D1D-9510-43C977899F50}|bai1_tichHop.csproj|solutionrelative:congty.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81914A0B-C817-4D1D-9510-43C977899F50}|bai1_tichHop.csproj|d:\\c#_tx1\\bai1_tichhop\\congty.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{81914A0B-C817-4D1D-9510-43C977899F50}|bai1_tichHop.csproj|solutionrelative:congty.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 199,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "THUVIEN.xsd",
+              "DocumentMoniker": "D:\\C#_Tx1\\bai1_tichHop\\THUVIEN.xsd",
+              "RelativeDocumentMoniker": "THUVIEN.xsd",
+              "ToolTip": "D:\\C#_Tx1\\bai1_tichHop\\THUVIEN.xsd",
+              "RelativeToolTip": "THUVIEN.xsd",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2025-10-20T22:06:02.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "THUVIEN.xslt",
+              "DocumentMoniker": "D:\\C#_Tx1\\bai1_tichHop\\THUVIEN.xslt",
+              "RelativeDocumentMoniker": "THUVIEN.xslt",
+              "ToolTip": "D:\\C#_Tx1\\bai1_tichHop\\THUVIEN.xslt",
+              "RelativeToolTip": "THUVIEN.xslt",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwEoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
+              "WhenOpened": "2025-10-20T22:07:19.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "THUVIEN.xml",
+              "DocumentMoniker": "D:\\C#_Tx1\\bai1_tichHop\\THUVIEN.xml",
+              "RelativeDocumentMoniker": "THUVIEN.xml",
+              "ToolTip": "D:\\C#_Tx1\\bai1_tichHop\\THUVIEN.xml",
+              "RelativeToolTip": "THUVIEN.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-10-20T22:06:34.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{dd1ddd20-d59b-11da-a94d-0800200c9a66}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "THUVIEN.xsd [Design]",
+              "DocumentMoniker": "D:\\C#_Tx1\\bai1_tichHop\\THUVIEN.xsd",
+              "RelativeDocumentMoniker": "THUVIEN.xsd",
+              "ToolTip": "D:\\C#_Tx1\\bai1_tichHop\\THUVIEN.xsd [Design]",
+              "RelativeToolTip": "THUVIEN.xsd [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2025-10-20T22:05:57.927Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f53-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "congty.xslt",
+              "DocumentMoniker": "D:\\C#_Tx1\\bai1_tichHop\\congty.xslt",
+              "RelativeDocumentMoniker": "congty.xslt",
+              "ToolTip": "D:\\C#_Tx1\\bai1_tichHop\\congty.xslt",
+              "RelativeToolTip": "congty.xslt",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAkwJcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
+              "WhenOpened": "2025-10-20T20:46:48.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "congty.xml",
+              "DocumentMoniker": "D:\\C#_Tx1\\bai1_tichHop\\congty.xml",
+              "RelativeDocumentMoniker": "congty.xml",
+              "ToolTip": "D:\\C#_Tx1\\bai1_tichHop\\congty.xml",
+              "RelativeToolTip": "congty.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-10-20T20:20:01.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "congty.xsd",
+              "DocumentMoniker": "D:\\C#_Tx1\\bai1_tichHop\\congty.xsd",
+              "RelativeDocumentMoniker": "congty.xsd",
+              "ToolTip": "D:\\C#_Tx1\\bai1_tichHop\\congty.xsd",
+              "RelativeToolTip": "congty.xsd",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2025-10-20T19:53:54.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "congty.xsd [Design]",
+              "DocumentMoniker": "D:\\C#_Tx1\\bai1_tichHop\\congty.xsd",
+              "RelativeDocumentMoniker": "congty.xsd",
+              "ToolTip": "D:\\C#_Tx1\\bai1_tichHop\\congty.xsd [Design]",
+              "RelativeToolTip": "congty.xsd [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2025-10-20T19:53:42.76Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\C#_Tx1\\bai1_tichHop\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\C#_Tx1\\bai1_tichHop\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T19:50:06.096Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
